@@ -1,0 +1,72 @@
+# ========================================
+# TalentScout AI Backend - FastAPI Dependencies
+# ========================================
+# Backend-specific requirements for the FastAPI application
+
+# ----------------------------------------
+# Web Framework
+# ----------------------------------------
+fastapi==0.109.0              # Modern, fast web framework
+uvicorn[standard]==0.25.0     # Lightning-fast ASGI server
+
+# ----------------------------------------
+# Request Handling
+# ----------------------------------------
+python-multipart==0.0.6       # Form data and file upload support
+aiofiles==23.2.1              # Async file operations
+pydantic==2.5.3               # Data validation using Python type hints
+pydantic-settings==2.1.0      # Settings management for Pydantic
+
+# ----------------------------------------
+# CORS & Middleware
+# ----------------------------------------
+# CORS is included in FastAPI, no additional package needed
+
+# ----------------------------------------
+# Database
+# ----------------------------------------
+psycopg2-binary==2.9.9        # PostgreSQL adapter
+sqlalchemy==2.0.23            # SQL toolkit and ORM
+alembic==1.13.1               # Database migrations (optional)
+
+# ----------------------------------------
+# Environment & Configuration
+# ----------------------------------------
+python-dotenv==1.0.0          # Load environment variables from .env
+
+# ----------------------------------------
+# Authentication & Security (optional)
+# ----------------------------------------
+# python-jose[cryptography]==3.3.0  # JWT tokens
+# passlib[bcrypt]==1.7.4            # Password hashing
+# python-multipart==0.0.6           # OAuth2 with Password flow
+
+# ----------------------------------------
+# API Documentation
+# ----------------------------------------
+# Swagger UI and ReDoc are included with FastAPI
+
+# ----------------------------------------
+# Logging & Monitoring (optional)
+# ----------------------------------------
+# structlog==24.1.0           # Structured logging
+# python-json-logger==2.0.7   # JSON log formatter
+
+# ----------------------------------------
+# Testing (optional)
+# ----------------------------------------
+# pytest==7.4.3               # Testing framework
+# pytest-asyncio==0.21.1      # Async test support
+# httpx==0.26.0               # Async HTTP client for testing
+
+# ----------------------------------------
+# Production Dependencies (optional)
+# ----------------------------------------
+# gunicorn==21.2.0            # Production WSGI server
+# supervisor==4.2.5           # Process control system
+# sentry-sdk[fastapi]==1.40.0 # Error tracking
+
+# ----------------------------------------
+# Rate Limiting (optional)
+# ----------------------------------------
+# slowapi==0.1.9              # Rate limiting for FastAPI

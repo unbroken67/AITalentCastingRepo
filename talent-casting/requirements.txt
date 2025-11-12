@@ -1,0 +1,79 @@
+# ========================================
+# TalentScout AI - Python Dependencies
+# ========================================
+# Main project requirements for the talent-casting application
+
+# ----------------------------------------
+# Core Dependencies
+# ----------------------------------------
+python-dotenv==1.0.0          # Environment variable management
+
+# ----------------------------------------
+# Database & Storage
+# ----------------------------------------
+# PostgreSQL
+psycopg2-binary==2.9.9        # PostgreSQL adapter
+sqlalchemy==2.0.23            # SQL toolkit and ORM
+
+# Vector Database
+chromadb==0.4.18              # Vector embeddings storage
+
+# ----------------------------------------
+# AI/ML & LLM
+# ----------------------------------------
+# LangChain Ecosystem
+langchain==0.1.0              # LangChain core
+langchain-openai==0.0.2       # OpenAI integration
+langchain-core==0.1.10        # LangChain core components
+langgraph==0.0.20             # Graph-based agent workflows
+
+# OpenAI SDK
+openai==1.6.1                 # OpenAI API client
+
+# ----------------------------------------
+# Document Processing
+# ----------------------------------------
+PyPDF2==3.0.1                 # PDF reading
+python-docx==1.1.0            # DOCX document processing
+opencv-python==4.8.1.78       # Image/video processing
+pillow==10.1.0                # Image processing
+
+# ----------------------------------------
+# Data Generation & Testing
+# ----------------------------------------
+faker==21.0.0                 # Synthetic data generation
+
+# ----------------------------------------
+# Development & Jupyter
+# ----------------------------------------
+jupyter==1.0.0                # Jupyter notebook
+ipykernel==6.27.1             # IPython kernel for Jupyter
+
+# ----------------------------------------
+# FastAPI Backend (see backend/requirements.txt for details)
+# ----------------------------------------
+fastapi==0.109.0              # Modern web framework
+uvicorn[standard]==0.25.0     # ASGI server
+python-multipart==0.0.6       # Form/file uploads
+aiofiles==23.2.1              # Async file operations
+
+# ----------------------------------------
+# Utilities
+# ----------------------------------------
+requests==2.31.0              # HTTP library
+pydantic==2.5.3               # Data validation
+pydantic-settings==2.1.0      # Settings management
+
+# ----------------------------------------
+# Optional: Performance & Monitoring
+# ----------------------------------------
+# tqdm==4.66.1                # Progress bars
+# rich==13.7.0                # Rich terminal output
+# structlog==24.1.0           # Structured logging
+
+# ----------------------------------------
+# Optional: Production Deployment
+# ----------------------------------------
+# gunicorn==21.2.0            # WSGI server for production
+# sentry-sdk==1.40.0          # Error tracking
+# redis==5.0.1                # Caching (optional)
